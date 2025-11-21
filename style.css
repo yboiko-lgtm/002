@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #d16ba5 0%, #86a8e7 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: linear-gradient(135deg, #fff1fb 0%, #e1bee7 100%);
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(145, 61, 136, 0.18);
+    text-align: center;
+}
+
+.form-container {
+    margin-bottom: 24px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 92%;
+    padding: 10px;
+    margin: 11px 0;
+    border: 1px solid #d16ba5;
+    border-radius: 6px;
+    background: #faf0fb;
+    color: #6c3483;
+    transition: border 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border: 1.5px solid #a084ff;
+    outline: none;
+}
+
+button {
+    width: 98%;
+    padding: 12px;
+    background: linear-gradient(135deg, #e040fb 25%, #7c4dff 100%);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 4px;
+    transition: background 0.25s, transform 0.1s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #ea80fc 10%, #8c9eff 90%);
+    transform: scale(1.035);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+    background: #fce4ec;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ce93d8;
+    color: #6c3483;
+    font-weight: 500;
+}
+
+thead {
+    background: linear-gradient(90deg, #7c4dff 0%, #e040fb 100%);
+    color: white;
+}
+
+h2 {
+    color: #7c4dff;
+    font-weight: bold;
+}
+
+p {
+    color: #6c3483;
+    margin: 18px 0;
+}

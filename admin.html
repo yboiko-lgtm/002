@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сторінка адміністратора</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Зареєстровані користувачі</h2>
+        <table id="users-table">
+            <thead>
+                <tr>
+                    <th>Ім'я користувача</th>
+                    <th>Пароль</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+        <button onclick="window.location.href='index.html'">Вийти</button>
+    </div>
+    <script src="script.js"></script>
+    <script>
+        if (window.location.pathname.endsWith('admin.html')) {
+            loadUsersForAdmin();
+        }
+    </script>
+</body>
+</html>
